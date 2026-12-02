@@ -1,0 +1,879 @@
+{
+ "args": {
+  "demo": true,
+  "ravdess": null,
+  "cremad": null,
+  "wesad": null,
+  "max_clips": null,
+  "runs": 1,
+  "seed": 0,
+  "out": "results",
+  "wolves": 5,
+  "iters": 5,
+  "lam": 0.9,
+  "trees": 100,
+  "gwo_trees": 25,
+  "wv": 1.0,
+  "wh": 1.0,
+  "delta": 0.1,
+  "smooth_w": 3,
+  "ratios": [
+   5,
+   10,
+   20
+  ],
+  "c_v": 0.05,
+  "val_hours": 24,
+  "test_hours": 48,
+  "emerg_weight": 0.05,
+  "p_unfam_emerg": 0.6,
+  "p_unfam_normal": 0.1,
+  "bad_gps": 0.03,
+  "p_noreply": 0.7,
+  "p_false_esc": 0.05,
+  "verify_s": 12,
+  "cooldown_s": 60
+ },
+ "aggregate": {
+  "agents|voice|all_features|precision": [
+   0.8130434782608695,
+   0.0
+  ],
+  "agents|voice|all_features|recall": [
+   0.6131147540983607,
+   0.0
+  ],
+  "agents|voice|all_features|f1": [
+   0.6990654205607477,
+   0.0
+  ],
+  "agents|voice|all_features|n_features": [
+   170.0,
+   0.0
+  ],
+  "agents|voice|all_features|model_kb": [
+   3116.634765625,
+   0.0
+  ],
+  "agents|voice|all_features|infer_ms": [
+   44.56203400002172,
+   0.0
+  ],
+  "agents|voice|gwo_selected|precision": [
+   0.7897196261682243,
+   0.0
+  ],
+  "agents|voice|gwo_selected|recall": [
+   0.5540983606557377,
+   0.0
+  ],
+  "agents|voice|gwo_selected|f1": [
+   0.651252408477842,
+   0.0
+  ],
+  "agents|voice|gwo_selected|n_features": [
+   94.0,
+   0.0
+  ],
+  "agents|voice|gwo_selected|model_kb": [
+   3338.9013671875,
+   0.0
+  ],
+  "agents|voice|gwo_selected|infer_ms": [
+   44.27154800000911,
+   0.0
+  ],
+  "agents|heart|all_features|precision": [
+   0.8947368421052632,
+   0.0
+  ],
+  "agents|heart|all_features|recall": [
+   0.9444444444444444,
+   0.0
+  ],
+  "agents|heart|all_features|f1": [
+   0.918918918918919,
+   0.0
+  ],
+  "agents|heart|all_features|n_features": [
+   12.0,
+   0.0
+  ],
+  "agents|heart|all_features|model_kb": [
+   1316.1572265625,
+   0.0
+  ],
+  "agents|heart|all_features|infer_ms": [
+   48.598962666777275,
+   0.0
+  ],
+  "agents|heart|gwo_selected|precision": [
+   0.8986486486486487,
+   0.0
+  ],
+  "agents|heart|gwo_selected|recall": [
+   0.9236111111111112,
+   0.0
+  ],
+  "agents|heart|gwo_selected|f1": [
+   0.910958904109589,
+   0.0
+  ],
+  "agents|heart|gwo_selected|n_features": [
+   4.0,
+   0.0
+  ],
+  "agents|heart|gwo_selected|model_kb": [
+   1198.9521484375,
+   0.0
+  ],
+  "agents|heart|gwo_selected|infer_ms": [
+   43.40948400010045,
+   0.0
+  ],
+  "fusion|5|voice_only|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|5|voice_only|detected": [
+   33.0,
+   0.0
+  ],
+  "fusion|5|voice_only|recall": [
+   0.8461538461538461,
+   0.0
+  ],
+  "fusion|5|voice_only|precision": [
+   0.75,
+   0.0
+  ],
+  "fusion|5|voice_only|f1": [
+   0.7951807228915662,
+   0.0
+  ],
+  "fusion|5|voice_only|false_alarms_per_hour": [
+   0.22916666666666666,
+   0.0
+  ],
+  "fusion|5|voice_only|prompts_per_hour": [
+   2.3541666666666665,
+   0.0
+  ],
+  "fusion|5|voice_only|mean_delay_s": [
+   34.515151515151516,
+   0.0
+  ],
+  "fusion|5|voice_only|T1": [
+   0.6,
+   0.0
+  ],
+  "fusion|5|voice_only|T2": [
+   0.7,
+   0.0
+  ],
+  "fusion|5|heart_only|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|5|heart_only|detected": [
+   39.0,
+   0.0
+  ],
+  "fusion|5|heart_only|recall": [
+   1.0,
+   0.0
+  ],
+  "fusion|5|heart_only|precision": [
+   0.975,
+   0.0
+  ],
+  "fusion|5|heart_only|f1": [
+   0.9873417721518987,
+   0.0
+  ],
+  "fusion|5|heart_only|false_alarms_per_hour": [
+   0.020833333333333332,
+   0.0
+  ],
+  "fusion|5|heart_only|prompts_per_hour": [
+   0.10416666666666667,
+   0.0
+  ],
+  "fusion|5|heart_only|mean_delay_s": [
+   5.82051282051282,
+   0.0
+  ],
+  "fusion|5|heart_only|T1": [
+   0.8,
+   0.0
+  ],
+  "fusion|5|heart_only|T2": [
+   0.85,
+   0.0
+  ],
+  "fusion|5|fusion_no_location|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|5|fusion_no_location|detected": [
+   38.0,
+   0.0
+  ],
+  "fusion|5|fusion_no_location|recall": [
+   0.9743589743589743,
+   0.0
+  ],
+  "fusion|5|fusion_no_location|precision": [
+   1.0,
+   0.0
+  ],
+  "fusion|5|fusion_no_location|f1": [
+   0.9870129870129869,
+   0.0
+  ],
+  "fusion|5|fusion_no_location|false_alarms_per_hour": [
+   0.0,
+   0.0
+  ],
+  "fusion|5|fusion_no_location|prompts_per_hour": [
+   0.020833333333333332,
+   0.0
+  ],
+  "fusion|5|fusion_no_location|mean_delay_s": [
+   4.973684210526316,
+   0.0
+  ],
+  "fusion|5|fusion_no_location|T1": [
+   0.65,
+   0.0
+  ],
+  "fusion|5|fusion_no_location|T2": [
+   0.7,
+   0.0
+  ],
+  "fusion|5|full_threshold_shift|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|5|full_threshold_shift|detected": [
+   37.0,
+   0.0
+  ],
+  "fusion|5|full_threshold_shift|recall": [
+   0.9487179487179487,
+   0.0
+  ],
+  "fusion|5|full_threshold_shift|precision": [
+   1.0,
+   0.0
+  ],
+  "fusion|5|full_threshold_shift|f1": [
+   0.9736842105263158,
+   0.0
+  ],
+  "fusion|5|full_threshold_shift|false_alarms_per_hour": [
+   0.0,
+   0.0
+  ],
+  "fusion|5|full_threshold_shift|prompts_per_hour": [
+   0.0,
+   0.0
+  ],
+  "fusion|5|full_threshold_shift|mean_delay_s": [
+   9.432432432432432,
+   0.0
+  ],
+  "fusion|5|full_threshold_shift|T1": [
+   0.75,
+   0.0
+  ],
+  "fusion|5|full_threshold_shift|T2": [
+   0.8,
+   0.0
+  ],
+  "fusion|5|additive_L_ablation|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|5|additive_L_ablation|detected": [
+   39.0,
+   0.0
+  ],
+  "fusion|5|additive_L_ablation|recall": [
+   1.0,
+   0.0
+  ],
+  "fusion|5|additive_L_ablation|precision": [
+   0.75,
+   0.0
+  ],
+  "fusion|5|additive_L_ablation|f1": [
+   0.8571428571428571,
+   0.0
+  ],
+  "fusion|5|additive_L_ablation|false_alarms_per_hour": [
+   0.2708333333333333,
+   0.0
+  ],
+  "fusion|5|additive_L_ablation|prompts_per_hour": [
+   1.0833333333333333,
+   0.0
+  ],
+  "fusion|5|additive_L_ablation|mean_delay_s": [
+   17.128205128205128,
+   0.0
+  ],
+  "fusion|5|additive_L_ablation|T1": [
+   0.55,
+   0.0
+  ],
+  "fusion|5|additive_L_ablation|T2": [
+   0.6,
+   0.0
+  ],
+  "fusion|10|voice_only|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|10|voice_only|detected": [
+   33.0,
+   0.0
+  ],
+  "fusion|10|voice_only|recall": [
+   0.8461538461538461,
+   0.0
+  ],
+  "fusion|10|voice_only|precision": [
+   0.75,
+   0.0
+  ],
+  "fusion|10|voice_only|f1": [
+   0.7951807228915662,
+   0.0
+  ],
+  "fusion|10|voice_only|false_alarms_per_hour": [
+   0.22916666666666666,
+   0.0
+  ],
+  "fusion|10|voice_only|prompts_per_hour": [
+   2.3541666666666665,
+   0.0
+  ],
+  "fusion|10|voice_only|mean_delay_s": [
+   34.515151515151516,
+   0.0
+  ],
+  "fusion|10|voice_only|T1": [
+   0.6,
+   0.0
+  ],
+  "fusion|10|voice_only|T2": [
+   0.7,
+   0.0
+  ],
+  "fusion|10|heart_only|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|10|heart_only|detected": [
+   39.0,
+   0.0
+  ],
+  "fusion|10|heart_only|recall": [
+   1.0,
+   0.0
+  ],
+  "fusion|10|heart_only|precision": [
+   0.975,
+   0.0
+  ],
+  "fusion|10|heart_only|f1": [
+   0.9873417721518987,
+   0.0
+  ],
+  "fusion|10|heart_only|false_alarms_per_hour": [
+   0.020833333333333332,
+   0.0
+  ],
+  "fusion|10|heart_only|prompts_per_hour": [
+   0.10416666666666667,
+   0.0
+  ],
+  "fusion|10|heart_only|mean_delay_s": [
+   5.82051282051282,
+   0.0
+  ],
+  "fusion|10|heart_only|T1": [
+   0.8,
+   0.0
+  ],
+  "fusion|10|heart_only|T2": [
+   0.85,
+   0.0
+  ],
+  "fusion|10|fusion_no_location|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|10|fusion_no_location|detected": [
+   38.0,
+   0.0
+  ],
+  "fusion|10|fusion_no_location|recall": [
+   0.9743589743589743,
+   0.0
+  ],
+  "fusion|10|fusion_no_location|precision": [
+   1.0,
+   0.0
+  ],
+  "fusion|10|fusion_no_location|f1": [
+   0.9870129870129869,
+   0.0
+  ],
+  "fusion|10|fusion_no_location|false_alarms_per_hour": [
+   0.0,
+   0.0
+  ],
+  "fusion|10|fusion_no_location|prompts_per_hour": [
+   0.020833333333333332,
+   0.0
+  ],
+  "fusion|10|fusion_no_location|mean_delay_s": [
+   4.973684210526316,
+   0.0
+  ],
+  "fusion|10|fusion_no_location|T1": [
+   0.65,
+   0.0
+  ],
+  "fusion|10|fusion_no_location|T2": [
+   0.7,
+   0.0
+  ],
+  "fusion|10|full_threshold_shift|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|10|full_threshold_shift|detected": [
+   37.0,
+   0.0
+  ],
+  "fusion|10|full_threshold_shift|recall": [
+   0.9487179487179487,
+   0.0
+  ],
+  "fusion|10|full_threshold_shift|precision": [
+   1.0,
+   0.0
+  ],
+  "fusion|10|full_threshold_shift|f1": [
+   0.9736842105263158,
+   0.0
+  ],
+  "fusion|10|full_threshold_shift|false_alarms_per_hour": [
+   0.0,
+   0.0
+  ],
+  "fusion|10|full_threshold_shift|prompts_per_hour": [
+   0.0,
+   0.0
+  ],
+  "fusion|10|full_threshold_shift|mean_delay_s": [
+   9.432432432432432,
+   0.0
+  ],
+  "fusion|10|full_threshold_shift|T1": [
+   0.75,
+   0.0
+  ],
+  "fusion|10|full_threshold_shift|T2": [
+   0.8,
+   0.0
+  ],
+  "fusion|10|additive_L_ablation|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|10|additive_L_ablation|detected": [
+   39.0,
+   0.0
+  ],
+  "fusion|10|additive_L_ablation|recall": [
+   1.0,
+   0.0
+  ],
+  "fusion|10|additive_L_ablation|precision": [
+   0.75,
+   0.0
+  ],
+  "fusion|10|additive_L_ablation|f1": [
+   0.8571428571428571,
+   0.0
+  ],
+  "fusion|10|additive_L_ablation|false_alarms_per_hour": [
+   0.2708333333333333,
+   0.0
+  ],
+  "fusion|10|additive_L_ablation|prompts_per_hour": [
+   1.0833333333333333,
+   0.0
+  ],
+  "fusion|10|additive_L_ablation|mean_delay_s": [
+   17.128205128205128,
+   0.0
+  ],
+  "fusion|10|additive_L_ablation|T1": [
+   0.55,
+   0.0
+  ],
+  "fusion|10|additive_L_ablation|T2": [
+   0.6,
+   0.0
+  ],
+  "fusion|20|voice_only|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|20|voice_only|detected": [
+   33.0,
+   0.0
+  ],
+  "fusion|20|voice_only|recall": [
+   0.8461538461538461,
+   0.0
+  ],
+  "fusion|20|voice_only|precision": [
+   0.75,
+   0.0
+  ],
+  "fusion|20|voice_only|f1": [
+   0.7951807228915662,
+   0.0
+  ],
+  "fusion|20|voice_only|false_alarms_per_hour": [
+   0.22916666666666666,
+   0.0
+  ],
+  "fusion|20|voice_only|prompts_per_hour": [
+   2.3541666666666665,
+   0.0
+  ],
+  "fusion|20|voice_only|mean_delay_s": [
+   34.515151515151516,
+   0.0
+  ],
+  "fusion|20|voice_only|T1": [
+   0.6,
+   0.0
+  ],
+  "fusion|20|voice_only|T2": [
+   0.7,
+   0.0
+  ],
+  "fusion|20|heart_only|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|20|heart_only|detected": [
+   39.0,
+   0.0
+  ],
+  "fusion|20|heart_only|recall": [
+   1.0,
+   0.0
+  ],
+  "fusion|20|heart_only|precision": [
+   0.975,
+   0.0
+  ],
+  "fusion|20|heart_only|f1": [
+   0.9873417721518987,
+   0.0
+  ],
+  "fusion|20|heart_only|false_alarms_per_hour": [
+   0.020833333333333332,
+   0.0
+  ],
+  "fusion|20|heart_only|prompts_per_hour": [
+   0.10416666666666667,
+   0.0
+  ],
+  "fusion|20|heart_only|mean_delay_s": [
+   5.82051282051282,
+   0.0
+  ],
+  "fusion|20|heart_only|T1": [
+   0.8,
+   0.0
+  ],
+  "fusion|20|heart_only|T2": [
+   0.85,
+   0.0
+  ],
+  "fusion|20|fusion_no_location|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|20|fusion_no_location|detected": [
+   38.0,
+   0.0
+  ],
+  "fusion|20|fusion_no_location|recall": [
+   0.9743589743589743,
+   0.0
+  ],
+  "fusion|20|fusion_no_location|precision": [
+   1.0,
+   0.0
+  ],
+  "fusion|20|fusion_no_location|f1": [
+   0.9870129870129869,
+   0.0
+  ],
+  "fusion|20|fusion_no_location|false_alarms_per_hour": [
+   0.0,
+   0.0
+  ],
+  "fusion|20|fusion_no_location|prompts_per_hour": [
+   0.020833333333333332,
+   0.0
+  ],
+  "fusion|20|fusion_no_location|mean_delay_s": [
+   4.973684210526316,
+   0.0
+  ],
+  "fusion|20|fusion_no_location|T1": [
+   0.65,
+   0.0
+  ],
+  "fusion|20|fusion_no_location|T2": [
+   0.7,
+   0.0
+  ],
+  "fusion|20|full_threshold_shift|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|20|full_threshold_shift|detected": [
+   37.0,
+   0.0
+  ],
+  "fusion|20|full_threshold_shift|recall": [
+   0.9487179487179487,
+   0.0
+  ],
+  "fusion|20|full_threshold_shift|precision": [
+   1.0,
+   0.0
+  ],
+  "fusion|20|full_threshold_shift|f1": [
+   0.9736842105263158,
+   0.0
+  ],
+  "fusion|20|full_threshold_shift|false_alarms_per_hour": [
+   0.0,
+   0.0
+  ],
+  "fusion|20|full_threshold_shift|prompts_per_hour": [
+   0.0,
+   0.0
+  ],
+  "fusion|20|full_threshold_shift|mean_delay_s": [
+   9.432432432432432,
+   0.0
+  ],
+  "fusion|20|full_threshold_shift|T1": [
+   0.75,
+   0.0
+  ],
+  "fusion|20|full_threshold_shift|T2": [
+   0.8,
+   0.0
+  ],
+  "fusion|20|additive_L_ablation|episodes": [
+   39.0,
+   0.0
+  ],
+  "fusion|20|additive_L_ablation|detected": [
+   39.0,
+   0.0
+  ],
+  "fusion|20|additive_L_ablation|recall": [
+   1.0,
+   0.0
+  ],
+  "fusion|20|additive_L_ablation|precision": [
+   0.75,
+   0.0
+  ],
+  "fusion|20|additive_L_ablation|f1": [
+   0.8571428571428571,
+   0.0
+  ],
+  "fusion|20|additive_L_ablation|false_alarms_per_hour": [
+   0.2708333333333333,
+   0.0
+  ],
+  "fusion|20|additive_L_ablation|prompts_per_hour": [
+   1.0833333333333333,
+   0.0
+  ],
+  "fusion|20|additive_L_ablation|mean_delay_s": [
+   17.128205128205128,
+   0.0
+  ],
+  "fusion|20|additive_L_ablation|T1": [
+   0.55,
+   0.0
+  ],
+  "fusion|20|additive_L_ablation|T2": [
+   0.6,
+   0.0
+  ],
+  "missing_input|none_missing|episodes": [
+   39.0,
+   0.0
+  ],
+  "missing_input|none_missing|detected": [
+   37.0,
+   0.0
+  ],
+  "missing_input|none_missing|recall": [
+   0.9487179487179487,
+   0.0
+  ],
+  "missing_input|none_missing|precision": [
+   1.0,
+   0.0
+  ],
+  "missing_input|none_missing|f1": [
+   0.9736842105263158,
+   0.0
+  ],
+  "missing_input|none_missing|false_alarms_per_hour": [
+   0.0,
+   0.0
+  ],
+  "missing_input|none_missing|prompts_per_hour": [
+   0.0,
+   0.0
+  ],
+  "missing_input|none_missing|mean_delay_s": [
+   9.432432432432432,
+   0.0
+  ],
+  "missing_input|none_missing|T1": [
+   0.75,
+   0.0
+  ],
+  "missing_input|none_missing|T2": [
+   0.8,
+   0.0
+  ],
+  "missing_input|heart_missing|episodes": [
+   39.0,
+   0.0
+  ],
+  "missing_input|heart_missing|detected": [
+   0.0,
+   0.0
+  ],
+  "missing_input|heart_missing|recall": [
+   0.0,
+   0.0
+  ],
+  "missing_input|heart_missing|precision": [
+   0.0,
+   0.0
+  ],
+  "missing_input|heart_missing|f1": [
+   0.0,
+   0.0
+  ],
+  "missing_input|heart_missing|false_alarms_per_hour": [
+   0.0,
+   0.0
+  ],
+  "missing_input|heart_missing|prompts_per_hour": [
+   0.0,
+   0.0
+  ],
+  "missing_input|heart_missing|mean_delay_s": [
+   NaN,
+   NaN
+  ],
+  "missing_input|voice_missing|episodes": [
+   39.0,
+   0.0
+  ],
+  "missing_input|voice_missing|detected": [
+   36.0,
+   0.0
+  ],
+  "missing_input|voice_missing|recall": [
+   0.9230769230769231,
+   0.0
+  ],
+  "missing_input|voice_missing|precision": [
+   1.0,
+   0.0
+  ],
+  "missing_input|voice_missing|f1": [
+   0.9600000000000001,
+   0.0
+  ],
+  "missing_input|voice_missing|false_alarms_per_hour": [
+   0.0,
+   0.0
+  ],
+  "missing_input|voice_missing|prompts_per_hour": [
+   0.25,
+   0.0
+  ],
+  "missing_input|voice_missing|mean_delay_s": [
+   27.88888888888889,
+   0.0
+  ],
+  "missing_input|location_missing|episodes": [
+   39.0,
+   0.0
+  ],
+  "missing_input|location_missing|detected": [
+   38.0,
+   0.0
+  ],
+  "missing_input|location_missing|recall": [
+   0.9743589743589743,
+   0.0
+  ],
+  "missing_input|location_missing|precision": [
+   1.0,
+   0.0
+  ],
+  "missing_input|location_missing|f1": [
+   0.9870129870129869,
+   0.0
+  ],
+  "missing_input|location_missing|false_alarms_per_hour": [
+   0.0,
+   0.0
+  ],
+  "missing_input|location_missing|prompts_per_hour": [
+   0.0,
+   0.0
+  ],
+  "missing_input|location_missing|mean_delay_s": [
+   20.13157894736842,
+   0.0
+  ],
+  "streams|val_episodes": [
+   17.0,
+   0.0
+  ],
+  "streams|test_episodes": [
+   39.0,
+   0.0
+  ]
+ }
+}

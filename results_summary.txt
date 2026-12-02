@@ -1,0 +1,45 @@
+==============================================================================
+WOMEN SAFETY AI GUARDIAN - EXPERIMENT OUTPUT   [SYNTHETIC DEMO DATA - pipeline check only, NOT dataset results]
+runs=1  wolves=5  iters=5  lambda=0.9  delta=0.1
+==============================================================================
+
+TABLE A. Agent-level results (subject-independent test set)
+Agent / setting              Prec    Rec     F1  #feat  size KB  ms/win
+voice RF all features       0.813  0.613  0.699    170     3117    44.6
+voice RF gwo selected       0.790  0.554  0.651     94     3339    44.3
+heart RF all features       0.895  0.944  0.919     12     1316    48.6
+heart RF gwo selected       0.899  0.924  0.911      4     1199    43.4
+
+TABLE B. System-level results on test stream, C_FN/C_FP = 5 (thresholds tuned on validation stream with Eq. 7)
+Setting                         Recall   Prec     F1  FalseAlarm/h  Prompts/h  Delay(s)    T1    T2
+(i-a) Voice agent alone           0.85   0.75   0.80          0.23       2.35      34.5  0.60  0.70
+(i-b) Heartbeat agent alone       1.00   0.97   0.99          0.02       0.10       5.8  0.80  0.85
+(iii) Fusion, no location         0.97   1.00   0.99          0.00       0.02       5.0  0.65  0.70
+(iv) FULL (threshold shift)       0.95   1.00   0.97          0.00       0.00       9.4  0.75  0.80
+Ablation: additive L_t            1.00   0.75   0.86          0.27       1.08      17.1  0.55  0.60
+
+TABLE B. System-level results on test stream, C_FN/C_FP = 10 (thresholds tuned on validation stream with Eq. 7)
+Setting                         Recall   Prec     F1  FalseAlarm/h  Prompts/h  Delay(s)    T1    T2
+(i-a) Voice agent alone           0.85   0.75   0.80          0.23       2.35      34.5  0.60  0.70
+(i-b) Heartbeat agent alone       1.00   0.97   0.99          0.02       0.10       5.8  0.80  0.85
+(iii) Fusion, no location         0.97   1.00   0.99          0.00       0.02       5.0  0.65  0.70
+(iv) FULL (threshold shift)       0.95   1.00   0.97          0.00       0.00       9.4  0.75  0.80
+Ablation: additive L_t            1.00   0.75   0.86          0.27       1.08      17.1  0.55  0.60
+
+TABLE B. System-level results on test stream, C_FN/C_FP = 20 (thresholds tuned on validation stream with Eq. 7)
+Setting                         Recall   Prec     F1  FalseAlarm/h  Prompts/h  Delay(s)    T1    T2
+(i-a) Voice agent alone           0.85   0.75   0.80          0.23       2.35      34.5  0.60  0.70
+(i-b) Heartbeat agent alone       1.00   0.97   0.99          0.02       0.10       5.8  0.80  0.85
+(iii) Fusion, no location         0.97   1.00   0.99          0.00       0.02       5.0  0.65  0.70
+(iv) FULL (threshold shift)       0.95   1.00   0.97          0.00       0.00       9.4  0.75  0.80
+Ablation: additive L_t            1.00   0.75   0.86          0.27       1.08      17.1  0.55  0.60
+
+TABLE C. Behaviour when an input is missing (full system, tuned thresholds)
+Condition                     Recall   Prec  FalseAlarm/h  Prompts/h  Delay(s)
+all inputs available            0.95   1.00          0.00       0.00       9.4
+heart rate missing (R=V,T1+0.1)    0.00   0.00          0.00       0.00       nan
+voice missing (R=H,verify only)    0.92   1.00          0.00       0.25      27.9
+location missing (L=0.5)        0.97   1.00          0.00       0.00      20.1
+
+Test stream: 48 h per run, 39 emergencies on average. Delay includes 12s confirmation wait when escalation goes through 'verify'.
+Assumptions: user ignores prompt in real emergency with p=0.70, replies 'fine' falsely with p=0.05; emergencies occur in unfamiliar places with p=0.60; GPS corrupted in 3% of fixes.
